@@ -1,0 +1,300 @@
+# names in the raw data (= joins renamed clubs) | display name | lat | lon
+[Germany]
+1.FC Heidenheim 1846=Heidenheim|Heidenheim|48.67|10.14
+Holstein Kiel|Holstein Kiel|54.35|10.12
+1. FC Köln=1.FC Köln|Köln|50.93|6.87
+1.FC Kaiserslautern|Kaiserslautern|49.43|7.78
+1.FC Nuremberg|Nürnberg|49.43|11.13
+1.FC Union Berlin|Union Berlin|52.46|13.57
+1.FSV Mainz 05|Mainz|49.98|8.22
+Alemannia Aachen|Aachen|50.79|6.10
+Arminia Bielefeld|Bielefeld|52.03|8.52
+Bayer 04 Leverkusen|Leverkusen|51.04|7.00
+Bayern Munich|Bayern Munich|48.22|11.62
+Borussia Dortmund|Dortmund|51.49|7.45
+Borussia Mönchengladbach|Mönchengladbach|51.17|6.39
+Eintracht Braunschweig|Braunschweig|52.29|10.52
+Eintracht Frankfurt|Frankfurt|50.07|8.65
+FC Augsburg|Augsburg|48.32|10.89
+FC Energie Cottbus|Cottbus|51.75|14.35
+FC Hansa Rostock|Hansa Rostock|54.08|12.10
+FC Ingolstadt 04|Ingolstadt|48.75|11.49
+FC Schalke 04|Schalke|51.55|7.07
+FC St. Pauli|St. Pauli|53.55|9.97
+Fortuna Düsseldorf|Düsseldorf|51.26|6.73
+Hamburger SV|Hamburg|53.59|9.90
+Hannover 96|Hannover|52.36|9.73
+Hertha BSC|Hertha Berlin|52.51|13.24
+Karlsruher SC|Karlsruhe|49.02|8.41
+MSV Duisburg|Duisburg|51.41|6.78
+RB Leipzig|RB Leipzig|51.35|12.35
+SC Freiburg|Freiburg|48.02|7.83
+SC Paderborn 07|Paderborn|51.73|8.71
+SV Darmstadt 98|Darmstadt|49.86|8.67
+SV Werder Bremen|Werder Bremen|53.07|8.84
+SpVgg Greuther Fürth|Greuther Fürth|49.49|11.00
+SpVgg Unterhaching|Unterhaching|48.07|11.62
+TSG 1899 Hoffenheim|Hoffenheim|49.24|8.89
+TSV 1860 Munich|1860 Munich|48.11|11.57
+VfB Stuttgart|Stuttgart|48.79|9.23
+VfL Bochum|Bochum|51.49|7.24
+VfL Wolfsburg|Wolfsburg|52.43|10.80
+[Netherlands]
+Almere City FC=Almere City|Almere City|52.39|5.24
+Telstar|Telstar|52.46|4.63
+ADO Den Haag|ADO Den Haag|52.06|4.38
+AZ Alkmaar|AZ Alkmaar|52.61|4.74
+Ajax Amsterdam|Ajax|52.31|4.94
+De Graafschap Doetinchem|De Graafschap|51.96|6.30
+Excelsior Rotterdam|Excelsior|51.92|4.52
+FC Den Bosch|Den Bosch|51.70|5.33
+FC Dordrecht|Dordrecht|51.80|4.68
+FC Emmen|Emmen|52.77|6.94
+FC Groningen|Groningen|53.21|6.59
+FC Utrecht|Utrecht|52.08|5.15
+FC Volendam|Volendam|52.49|5.07
+PEC Zwolle=FC Zwolle|PEC Zwolle|52.52|6.12
+Feyenoord Rotterdam|Feyenoord|51.89|4.52
+Fortuna Sittard|Fortuna Sittard|51.00|5.85
+Go Ahead Eagles|Go Ahead Eagles|52.26|6.17
+Heracles Almelo|Heracles|52.34|6.64
+NAC Breda|NAC Breda|51.59|4.75
+NEC Nijmegen|NEC Nijmegen|51.82|5.84
+PSV Eindhoven|PSV|51.44|5.47
+RBC Roosendaal|RBC Roosendaal|51.54|4.46
+RKC Waalwijk|RKC Waalwijk|51.69|5.07
+Roda JC Kerkrade|Roda JC|50.86|6.01
+SC Cambuur Leeuwarden=SC Cambuur-Leeuwarden|Cambuur|53.20|5.81
+SC Heerenveen|Heerenveen|52.96|5.94
+Sparta Rotterdam|Sparta Rotterdam|51.92|4.43
+Twente Enschede FC|Twente|52.24|6.84
+VVV-Venlo|VVV-Venlo|51.35|6.18
+Vitesse Arnhem|Vitesse|51.96|5.89
+Willem II Tilburg|Willem II|51.54|5.07
+[Portugal]
+Avs Futebol=AVS|AVS|41.37|-8.41
+Académica Coimbra|Académica|40.20|-8.41
+Belenenses SAD|Belenenses SAD|38.70|-9.21
+Boavista FC|Boavista|41.16|-8.64
+CD Feirense|Feirense|40.92|-8.54
+CD Nacional|Nacional|32.67|-16.88
+CD Santa Clara|Santa Clara|37.75|-25.65
+CD Tondela|Tondela|40.51|-8.08
+CD Trofense|Trofense|41.34|-8.55
+CF Os Belenenses|Belenenses|38.70|-9.21
+CF União Madeira|União Madeira|32.68|-17.05
+CS Marítimo|Marítimo|32.65|-16.93
+Casa Pia AC|Casa Pia|38.75|-9.20
+Clube Futebol Estrela da Amadora|Estrela da Amadora|38.75|-9.23
+Desportivo Aves (- 2020)|Aves|41.37|-8.41
+FC Alverca|Alverca|38.89|-9.03
+FC Arouca|Arouca|40.93|-8.25
+FC Famalicão|Famalicão|41.40|-8.52
+FC Paços de Ferreira|Paços de Ferreira|41.28|-8.38
+FC Penafiel|Penafiel|41.21|-8.28
+FC Porto|Porto|41.16|-8.58
+FC Vizela|Vizela|41.38|-8.31
+GD Chaves|Chaves|41.75|-7.46
+GD Estoril Praia|Estoril|38.72|-9.41
+Gil Vicente FC|Gil Vicente|41.55|-8.62
+Leixões SC|Leixões|41.18|-8.67
+Moreirense FC|Moreirense|41.38|-8.36
+Naval 1º de Maio|Naval|40.16|-8.86
+Portimonense SC|Portimonense|37.14|-8.54
+Rio Ave FC|Rio Ave|41.36|-8.74
+SC Beira-Mar|Beira-Mar|40.64|-8.60
+SC Braga|Braga|41.56|-8.43
+SC Campomaiorense (- 2001)|Campomaiorense|39.01|-7.07
+SC Farense|Farense|37.02|-7.93
+SC Olhanense|Olhanense|37.03|-7.84
+SC Salgueiros|Salgueiros|41.17|-8.61
+SL Benfica|Benfica|38.75|-9.18
+Sporting CP|Sporting CP|38.76|-9.16
+União de Leiria|União de Leiria|39.75|-8.81
+Varzim SC|Varzim|41.39|-8.77
+Vitória Guimarães SC|Vitória Guimarães|41.45|-8.30
+Vitória Setúbal FC|Vitória Setúbal|38.53|-8.89
+[France]
+Paris FC|Paris FC|48.82|2.35
+AC Ajaccio|AC Ajaccio|41.93|8.78
+AC Le Havre=Le Havre AC|Le Havre|49.50|0.17
+AJ Auxerre|Auxerre|47.79|3.59
+AS Monaco|Monaco|43.73|7.42
+AS Nancy-Lorraine|Nancy|48.70|6.21
+AS Saint-Étienne|Saint-Étienne|45.46|4.39
+Amiens SC|Amiens|49.89|2.26
+Angers SCO|Angers|47.46|-0.53
+Athlétic Club Arlésien|Arles|43.68|4.63
+CS Sedan-Ardennes|Sedan|49.70|4.95
+Clermont Foot 63|Clermont|45.82|3.12
+Dijon FCO|Dijon|47.32|5.07
+EA Guingamp|Guingamp|48.57|-3.16
+ESTAC Troyes|Troyes|48.31|4.10
+FC Girondins Bordeaux|Bordeaux|44.90|-0.56
+FC Istres Ouest Provence|Istres|43.52|4.98
+FC Lorient|Lorient|47.75|-3.37
+FC Metz|Metz|49.11|6.16
+FC Nantes|Nantes|47.26|-1.52
+FC Sochaux-Montbéliard|Sochaux|47.51|6.81
+FC Toulouse|Toulouse|43.58|1.43
+FC Évian Thonon Gaillard|Évian|45.92|6.12
+GFC Ajaccio|GFC Ajaccio|41.94|8.77
+Grenoble Foot 38|Grenoble|45.19|5.74
+LOSC Lille|Lille|50.61|3.13
+Le Mans Union Club 72|Le Mans|47.96|0.22
+Montpellier HSC|Montpellier|43.62|3.81
+Nîmes Olympique|Nîmes|43.82|4.36
+OGC Nice|Nice|43.71|7.19
+Olympique Lyon|Lyon|45.77|4.98
+Olympique Marseille|Marseille|43.27|5.40
+Paris Saint-Germain|PSG|48.84|2.25
+RC Lens|Lens|50.43|2.82
+RC Strasbourg Alsace|Strasbourg|48.56|7.75
+SC Bastia|Bastia|42.65|9.44
+SM Caen|Caen|49.18|-0.40
+Stade Brestois 29|Brest|48.40|-4.46
+Stade Reims|Reims|49.25|4.03
+Stade Rennais FC|Rennes|48.11|-1.71
+US Boulogne|Boulogne|50.72|1.62
+Valenciennes FC|Valenciennes|50.35|3.53
+[England]
+Luton Town=Luton|Luton|51.88|-0.43
+AFC Bournemouth|Bournemouth|50.74|-1.84
+Arsenal FC|Arsenal|51.555|-0.11
+Aston Villa|Aston Villa|52.51|-1.88
+Birmingham City|Birmingham|52.48|-1.87
+Blackburn Rovers|Blackburn|53.73|-2.49
+Blackpool FC|Blackpool|53.80|-3.05
+Bolton Wanderers|Bolton|53.58|-2.54
+Bradford City|Bradford|53.80|-1.76
+Brentford FC|Brentford|51.49|-0.29
+Brighton & Hove Albion|Brighton|50.86|-0.08
+Burnley FC|Burnley|53.79|-2.23
+Cardiff City|Cardiff|51.47|-3.20
+Charlton Athletic|Charlton|51.49|0.04
+Chelsea FC|Chelsea|51.48|-0.19
+Coventry City|Coventry|52.45|-1.50
+Crystal Palace|Crystal Palace|51.40|-0.09
+Derby County|Derby|52.91|-1.45
+Everton FC|Everton|53.44|-2.97
+Fulham FC|Fulham|51.475|-0.22
+Huddersfield Town|Huddersfield|53.65|-1.77
+Hull City|Hull|53.75|-0.37
+Ipswich Town|Ipswich|52.06|1.14
+Leeds United|Leeds|53.78|-1.57
+Leicester City|Leicester|52.62|-1.14
+Liverpool FC|Liverpool|53.43|-2.96
+Manchester City|Man City|53.48|-2.20
+Manchester United|Man United|53.46|-2.29
+Middlesbrough FC|Middlesbrough|54.58|-1.22
+Newcastle United|Newcastle|54.98|-1.62
+Norwich City|Norwich|52.62|1.31
+Nottingham Forest|Nottingham Forest|52.94|-1.13
+Portsmouth FC|Portsmouth|50.80|-1.06
+Queens Park Rangers|QPR|51.51|-0.23
+Reading FC|Reading|51.42|-0.98
+Sheffield United|Sheffield United|53.37|-1.47
+Southampton FC|Southampton|50.91|-1.39
+Stoke City|Stoke|52.99|-2.18
+Sunderland AFC|Sunderland|54.91|-1.39
+Swansea City|Swansea|51.64|-3.93
+Tottenham Hotspur|Tottenham|51.60|-0.07
+Watford FC|Watford|51.65|-0.40
+West Bromwich Albion|West Brom|52.51|-1.96
+West Ham United|West Ham|51.54|0.00
+Wigan Athletic|Wigan|53.55|-2.65
+Wolverhampton Wanderers|Wolves|52.59|-2.13
+[Spain]
+Albacete Balompié|Albacete|38.98|-1.85
+Athletic Bilbao|Athletic Bilbao|43.26|-2.95
+Atlético de Madrid|Atlético Madrid|40.44|-3.60
+CA Osasuna|Osasuna|42.80|-1.64
+CD Leganés|Leganés|40.34|-3.76
+CD Numancia|Numancia|41.75|-2.47
+CD Tenerife|Tenerife|28.46|-16.26
+Celta de Vigo|Celta Vigo|42.21|-8.74
+Cádiz CF|Cádiz|36.50|-6.27
+Córdoba CF|Córdoba|37.87|-4.76
+Deportivo Alavés|Alavés|42.84|-2.69
+Deportivo de La Coruña|Deportivo La Coruña|43.37|-8.42
+Elche CF|Elche|38.27|-0.66
+FC Barcelona|Barcelona|41.38|2.12
+Getafe CF|Getafe|40.33|-3.71
+Gimnàstic de Tarragona|Gimnàstic|41.13|1.27
+Girona FC|Girona|41.96|2.83
+Granada CF|Granada|37.15|-3.60
+Hércules CF|Hércules|38.36|-0.49
+Levante UD|Levante|39.49|-0.36
+Málaga CF|Málaga|36.73|-4.43
+RCD Espanyol Barcelona|Espanyol|41.35|2.08
+RCD Mallorca|Mallorca|39.59|2.63
+Racing Santander|Racing Santander|43.48|-3.79
+Rayo Vallecano|Rayo Vallecano|40.39|-3.66
+Real Betis Balompié|Real Betis|37.36|-5.98
+Real Madrid|Real Madrid|40.45|-3.69
+Real Murcia CF|Murcia|38.04|-1.14
+Real Oviedo|Oviedo|43.36|-5.87
+Real Sociedad|Real Sociedad|43.30|-1.97
+Real Valladolid CF|Valladolid|41.64|-4.76
+Real Zaragoza|Zaragoza|41.64|-0.90
+Recreativo Huelva|Recreativo|37.25|-6.95
+SD Eibar|Eibar|43.18|-2.48
+SD Huesca|Huesca|42.13|-0.42
+Sevilla FC|Sevilla|37.38|-5.97
+Sporting Gijón|Sporting Gijón|43.54|-5.64
+UD Almería|Almería|36.84|-2.44
+UD Las Palmas|Las Palmas|28.10|-15.46
+Valencia CF|Valencia|39.47|-0.36
+Villarreal CF|Villarreal|39.94|-0.10
+Xerez CD|Xerez|36.69|-6.12
+[Italy]
+Pisa Sporting Club=Pisa|Pisa|43.73|10.40
+AC Cesena|Cesena|44.14|12.26
+ACF Fiorentina=AC Fiorentina|Fiorentina|43.78|11.28
+AC Milan=Milan AC|AC Milan|45.47|9.11
+AC Monza|Monza|45.58|9.31
+Parma Calcio 1913=Parma FC=AC Parma|Parma|44.79|10.34
+AC Perugia|Perugia|43.11|12.36
+AC Siena|Siena|43.32|11.33
+Venezia FC=AC Venezia 1907|Venezia|45.43|12.36
+AS Bari|Bari|41.08|16.84
+AS Livorno|Livorno|43.53|10.32
+AS Roma|Roma|41.93|12.45
+Ancona Calcio|Ancona|43.56|13.52
+Ascoli Calcio 1898|Ascoli|42.86|13.59
+Atalanta BC|Atalanta|45.71|9.68
+Benevento Calcio|Benevento|41.12|14.78
+Bologna FC 1909|Bologna|44.49|11.31
+Brescia Calcio|Brescia|45.57|10.24
+Cagliari Calcio|Cagliari|39.20|9.14
+Carpi FC 1909|Carpi|44.78|10.88
+Catania SSD|Catania|37.52|15.07
+Chievo Verona|Chievo|45.44|10.97
+Como Calcio|Como|45.81|9.07
+Delfino Pescara 1936|Pescara|42.46|14.23
+Empoli FC=FC Empoli|Empoli|43.73|10.95
+FC Crotone|Crotone|39.08|17.12
+FC Internazionale=Inter Milan|Inter|45.48|9.13
+FC Messina Peloro|Messina|38.19|15.55
+Frosinone Calcio|Frosinone|41.63|13.32
+Genoa CFC|Genoa|44.42|8.95
+Hellas Verona|Verona|45.44|10.97
+Juventus FC|Juventus|45.11|7.64
+Modena FC|Modena|44.65|10.92
+Novara Calcio 1908|Novara|45.42|8.60
+Piacenza FC|Piacenza|45.05|9.70
+Reggina Calcio|Reggina|38.09|15.64
+SPAL=SPAL 2013|SPAL|44.84|11.61
+SS Lazio|Lazio|41.94|12.46
+SSC Napoli|Napoli|40.83|14.19
+Spezia Calcio|Spezia|44.10|9.81
+Torino FC=Torino Calcio|Torino|45.04|7.65
+Treviso FBC 1993|Treviso|45.67|12.24
+UC Sampdoria|Sampdoria|44.41|8.96
+US Cremonese|Cremonese|45.14|10.03
+US Lecce|Lecce|40.37|18.21
+US Palermo|Palermo|38.15|13.34
+US Salernitana 1919|Salernitana|40.65|14.82
+US Sassuolo|Sassuolo|44.71|10.65
+Udinese Calcio|Udinese|46.08|13.20
+Vicenza Calcio|Vicenza|45.55|11.55

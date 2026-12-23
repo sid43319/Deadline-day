@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deadline Day</title>
+<meta name="description" content="Two decades of European soccer transfers, adjusted for inflation.">
+</head>
+<body>
+<main id="app">
+  <section id="stage" aria-label="Map of transfers">
+    <canvas id="map"></canvas>
+    <header>
+      <h1>Deadline Day</h1>
+      <p id="tagline"></p>
+    </header>
+    <div id="season" aria-live="polite"></div>
+    <div id="legend"></div>
+    <div id="tip" hidden></div>
+  </section>
+  <section id="time" aria-label="Season">
+    <button id="play" type="button">Play</button>
+    <div id="bars" role="group" aria-label="Spending by season"></div>
+  </section>
+  <aside id="panel">
+    <div class="controls">
+      <input id="search" list="clubs" placeholder="Find a club" aria-label="Find a club" autocomplete="off">
+      <datalist id="clubs"></datalist>
+      <div class="seg" id="kind"><button type="button" data-v="0">Paid</button><button type="button" data-v="1">Free</button></div>
+      <div class="seg" id="money"><button type="button" data-v="adj">Adjusted</button><button type="button" data-v="raw">As paid</button></div>
+    </div>
+    <div id="club"></div>
+    <nav id="tabs"></nav>
+    <p id="note"></p>
+    <ol id="list"></ol>
+  </aside>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
