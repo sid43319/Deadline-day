@@ -1,0 +1,390 @@
+{
+ "hugo-lloris--tottenham": {
+  "x": 48.0,
+  "y": 28.0,
+  "w": 900,
+  "h": 900,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3687_by_Stepro.jpg"
+ },
+ "ayoze-perez--newcastle": {
+  "x": 36.0,
+  "y": 13.0,
+  "w": 660,
+  "h": 900,
+  "author": "David J Nelson Sports Photography",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ayoze_Perez_20150710.jpg"
+ },
+ "bruno-guimaraes--newcastle": {
+  "x": 54.0,
+  "y": 21.0,
+  "w": 496,
+  "h": 900,
+  "author": "SonoGrazy",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_35_(cropped_Bruno_Guimaraes).jpg"
+ },
+ "moussa-sissoko--newcastle": {
+  "x": 48.0,
+  "y": 8.0,
+  "w": 675,
+  "h": 900,
+  "author": "Ardfern",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Newcastle_United_vs_Sheffield_Wednesday,_23_September_2015_(04).JPG"
+ },
+ "douglas-luiz--aston-villa": {
+  "x": 34.0,
+  "y": 44.0,
+  "w": 900,
+  "h": 652,
+  "author": "Ardfern",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Aston_Villa,_25_September_2021_(16).jpg"
+ },
+ "youri-tielemans--aston-villa": {
+  "x": 49.0,
+  "y": 25.0,
+  "w": 600,
+  "h": 900,
+  "author": "Bryan Berlin",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Youri_Tielemans_Belgium_v_USA_6_July_2026-061.jpg",
+  "other": "with Belgium, 2026"
+ },
+ "ezri-konsa--aston-villa": {
+  "x": 86.0,
+  "y": 18.0,
+  "w": 900,
+  "h": 612,
+  "author": "Ardfern",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Aston_Villa,_25_September_2021_(37).jpg"
+ },
+ "fabian-schar--newcastle": {
+  "x": 53.0,
+  "y": 27.0,
+  "w": 494,
+  "h": 740,
+  "author": "Светлана Бекетова",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r.jpg",
+  "other": "with Switzerland, 2018"
+ },
+ "emiliano-martinez--aston-villa": {
+  "x": 50.0,
+  "y": 15.0,
+  "w": 571,
+  "h": 900,
+  "author": "u/reepers_hellcat",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_14_(Emiliano_Mart%C3%ADnez).jpg"
+ },
+ "michael-olise--bayern-munich": {
+  "x": 48.0,
+  "y": 21.0,
+  "w": 720,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_25_(cropped).jpg"
+ },
+ "lukasz-piszczek--dortmund": {
+  "x": 49.0,
+  "y": 50.0,
+  "w": 900,
+  "h": 820,
+  "author": "Thomas Rodenbücher",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Piszczek_2014.jpg"
+ },
+ "alejandro-grimaldo--leverkusen": {
+  "x": 53.0,
+  "y": 20.0,
+  "w": 600,
+  "h": 900,
+  "author": "Bryan Berlin",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg",
+  "other": "with Spain, 2026"
+ },
+ "julian-brandt--leverkusen": {
+  "x": 57.0,
+  "y": 33.0,
+  "w": 600,
+  "h": 900,
+  "author": "Granada",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20180602_FIFA_Friendly_Match_Austria_vs._Germany_Julian_Brandt_850_0710.jpg",
+  "other": "with Germany, 2018"
+ },
+ "alphonso-davies--bayern-munich": {
+  "x": 37.0,
+  "y": 31.5,
+  "w": 900,
+  "h": 600,
+  "author": "Sven Mandel",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019147183953_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0402_-_B70I8701.jpg"
+ },
+ "serge-gnabry--bayern-munich": {
+  "x": 72.7,
+  "y": 21.0,
+  "w": 900,
+  "h": 600,
+  "author": "Sven Mandel",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019147190300_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_1012_-_B70I9311.jpg"
+ },
+ "erling-haaland--dortmund": {
+  "x": 90.0,
+  "y": 11.0,
+  "w": 900,
+  "h": 577,
+  "author": "Vyacheslav Evdokimov",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_vs_FC_Zenit_10-28-2020_(2).jpg"
+ },
+ "lukas-hradecky--leverkusen": {
+  "x": 51.0,
+  "y": 26.0,
+  "w": 695,
+  "h": 900,
+  "author": "Pyaet",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg"
+ },
+ "edmond-tapsoba--leverkusen": {
+  "x": 57.0,
+  "y": 23.0,
+  "w": 636,
+  "h": 900,
+  "author": "Pyaet",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Edmond_Tapsoba,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1)_(cropped).jpg"
+ },
+ "ibrahima-konate--rb-leipzig": {
+  "x": 40.0,
+  "y": 15.0,
+  "w": 900,
+  "h": 600,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-03-30_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Hertha_BSC_StP_3845_LR10_by_Stepro.jpg"
+ },
+ "timo-werner--rb-leipzig": {
+  "x": 59.0,
+  "y": 15.0,
+  "w": 900,
+  "h": 900,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-07-12_Fu%C3%9Fball;_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1025_by_Stepro.jpg"
+ },
+ "josko-gvardiol--rb-leipzig": {
+  "x": 25.0,
+  "y": 14.0,
+  "w": 900,
+  "h": 900,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1735_by_Stepro.jpg"
+ },
+ "janis-blaswich--rb-leipzig": {
+  "x": 61.0,
+  "y": 25.0,
+  "w": 675,
+  "h": 900,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2133_by_Stepro_(cropped).jpg"
+ },
+ "leonardo-bonucci--juventus": {
+  "x": 47.0,
+  "y": 15.0,
+  "w": 610,
+  "h": 900,
+  "author": "Original:  Muhammad Ashiq from Singapore, Singapore / Derivative work:  Danyele",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Singapore_Selection_vs_Juventus_-_2014_-_Leonardo_Bonucci.jpg"
+ },
+ "arturo-vidal--juventus": {
+  "x": 52.0,
+  "y": 11.0,
+  "w": 636,
+  "h": 900,
+  "author": "Real_Madrid_vs_Juventus,_24_October_2013_Champions_League_B_22.JPG: LauraHale\nde",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arturo_Vidal,_Real_Madrid_vs_Juventus,_24_October_2013_Champions_League.JPG"
+ },
+ "andrea-pirlo--juventus": {
+  "x": 50.0,
+  "y": 8.0,
+  "w": 610,
+  "h": 900,
+  "author": "LauraHale",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_vs_Juventus,_24_October_2013_Champions_League_21.JPG"
+ },
+ "miralem-pjanic--juventus": {
+  "x": 69.5,
+  "y": 38.0,
+  "w": 900,
+  "h": 599,
+  "author": "All-Pro Reels from District of Columbia, USA",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Icc-16_43826041182_o_(50121710307).jpg"
+ },
+ "lautaro-martinez--inter": {
+  "x": 58.0,
+  "y": 23.0,
+  "w": 441,
+  "h": 547,
+  "author": "Erjonallaraj",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Edison_ndreca_inter_egnatia_italy_(cropped_Lautaro_Mart%C3%ADnez).jpg"
+ },
+ "federico-dimarco--inter": {
+  "x": 31.0,
+  "y": 15.0,
+  "w": 633,
+  "h": 900,
+  "author": "Original:  Werner100359 / Derivative work:  Danyele",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_73_-_Federico_Dimarco_(cropped).jpg"
+ },
+ "marcelo-brozovic--inter": {
+  "x": 54.0,
+  "y": 25.0,
+  "w": 480,
+  "h": 623,
+  "author": "Антон Зайцев",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Brozovi%C4%87_2021_(cropped).jpg",
+  "other": "with Croatia, 2021"
+ },
+ "pierre-kalulu--ac-milan": {
+  "x": 50.0,
+  "y": 28.0,
+  "w": 536,
+  "h": 611,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PierreKalulu2022.jpg"
+ },
+ "alessandro-bastoni--inter": {
+  "x": 74.0,
+  "y": 18.0,
+  "w": 780,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_70.jpg"
+ },
+ "sandro-tonali--ac-milan": {
+  "x": 75.6,
+  "y": 13.4,
+  "w": 900,
+  "h": 724,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs._AC_Mailand_(UEFA_Championsleague_2022-09-06)_59.jpg"
+ },
+ "jeremie-frimpong--leverkusen": {
+  "x": 26.0,
+  "y": 33.0,
+  "w": 900,
+  "h": 600,
+  "author": "Timmy96",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeremie_Frimpong_04012026_(5).jpg",
+  "other": "with Liverpool, 2026"
+ },
+ "suso--ac-milan": {
+  "x": 48.0,
+  "y": 36.0,
+  "w": 787,
+  "h": 900,
+  "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suso_(31931880485).jpg"
+ },
+ "mile-svilar--roma": {
+  "x": 40.0,
+  "y": 20.0,
+  "w": 602,
+  "h": 900,
+  "author": "Original:  LittleWhites / Derivative work:  Danyele",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mile_Svilar_(cropped).jpeg"
+ },
+ "alessandro-florenzi--roma": {
+  "x": 47.0,
+  "y": 33.0,
+  "w": 520,
+  "h": 900,
+  "author": "Wolf at Italian Wikipedia",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Florenzi,_Roma-Udinese_17_marzo_2014.jpg"
+ },
+ "evan-ndicka--roma": {
+  "x": 52.0,
+  "y": 24.0,
+  "w": 600,
+  "h": 900,
+  "author": "Bryan Berlin",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Evan_Ndicka_Cote_D%27Ivoire_v_Ecuador_14_June_2026-59.jpg",
+  "other": "with Ivory Coast, 2026"
+ },
+ "radja-nainggolan--roma": {
+  "x": 45.0,
+  "y": 21.0,
+  "w": 900,
+  "h": 675,
+  "author": "The original uploader was Wolf at Italian Wikipedia. real author is romazone on ",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Radja_Nainggolan_in_2014_(cropped).jpg"
+ },
+ "giovanni-di-lorenzo--napoli": {
+  "x": 65.0,
+  "y": 14.0,
+  "w": 593,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Di_Lorenzo_in_Salzburg_v_Napoli.jpg"
+ },
+ "kalidou-koulibaly--napoli": {
+  "x": 45.0,
+  "y": 11.0,
+  "w": 567,
+  "h": 900,
+  "author": "Original:  Werner100359\nDerivative work:  Danyele",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_SSC_Napoli_(Championsleague_3._Runde_23._Oktober_2019)_39_-_Koulibaly_(cropped).jpg"
+ },
+ "theo-hernandez--ac-milan": {
+  "x": 48.0,
+  "y": 12.0,
+  "w": 669,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs._AC_Mailand_(UEFA_Championsleague_2022-09-06)_Th%C3%A9o_Hernandez.jpg"
+ },
+ "rafael-leao--ac-milan": {
+  "x": 63.0,
+  "y": 25.0,
+  "w": 543,
+  "h": 611,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LeaoFCSalzburg2022(cropped).jpg"
+ },
+ "nicolo-zaniolo--roma": {
+  "none": "Only a U19 shot from behind and a distant match view exist in his category"
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "joshua-kimmich--bayern-munich": {
+  "x": 50.0,
+  "y": 14.0,
+  "w": 649,
+  "h": 900,
+  "author": "Rufus46",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Joshua_Kimmich_Training_2017-03_FC_Bayern_Muenchen-2.jpg"
+ },
+ "erling-haaland--man-city": {
+  "x": 45.0,
+  "y": 13.0,
+  "w": 900,
+  "h": 600,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2718.jpg"
+ },
+ "christopher-nkunku--rb-leipzig": {
+  "x": 63.0,
+  "y": 11.0,
+  "w": 900,
+  "h": 600,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1564_by_Stepro.jpg"
+ },
+ "nick-pope--burnley": {
+  "x": 55.0,
+  "y": 13.0,
+  "w": 578,
+  "h": 900,
+  "author": "Charltonkyle",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nick_Pope_23-04-2016_1.jpg",
+  "other": "with Charlton, 2016"
+ },
+ "jose-maria-gimenez--atletico-madrid": {
+  "x": 27.0,
+  "y": 16.0,
+  "w": 900,
+  "h": 783,
+  "author": "Антон Зайцев",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_(2).jpg"
+ },
+ "diego-costa--atletico-madrid": {
+  "x": 40.0,
+  "y": 30.0,
+  "w": 618,
+  "h": 774,
+  "author": "Carlos Delgado",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Diego_Costa_-_01_(cropped).jpg"
+ },
+ "viktor-gyokeres--sporting-cp": {
+  "x": 45.0,
+  "y": 35.0,
+  "w": 643,
+  "h": 900,
+  "author": "Mikael Hervestad",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Viktor_Gy%C3%B6keres_2026-06-04_1_(cropped)_1.jpg",
+  "other": "with Sweden, 2026"
+ },
+ "nico-paz--como": {
+  "x": 55.0,
+  "y": 23.0,
+  "w": 387,
+  "h": 721,
+  "author": "Fra Casa",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Como_2025.jpg"
+ },
+ "morgan-rogers--aston-villa": {
+  "x": 47.0,
+  "y": 17.0,
+  "w": 531,
+  "h": 763,
+  "author": "MintyGel",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Morgan_Rogers_April_2026_(cropped).jpg"
+ },
+ "andre-onana--ajax": {
+  "x": 50.0,
+  "y": 17.0,
+  "w": 563,
+  "h": 900,
+  "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chelsea_4_Ajax_4_(49023196701)_(cropped).jpg"
+ },
+ "david-hancko--feyenoord": {
+  "x": 49.0,
+  "y": 20.0,
+  "w": 692,
+  "h": 900,
+  "author": "Carlo Bruil Fotografie",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%A1vid_Hancko.jpg"
+ },
+ "robert-lewandowski--bayern-munich": {
+  "x": 45.0,
+  "y": 17.0,
+  "w": 600,
+  "h": 900,
+  "author": "Steffen Prößdorf",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2672_by_Stepro.jpg"
+ },
+ "ricardo-horta--braga": {
+  "x": 50.0,
+  "y": 31.0,
+  "w": 812,
+  "h": 663,
+  "author": "Agencia LUSA",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ricardo_horta_06_2023.png"
+ },
+ "pedri--barcelona": {
+  "x": 48.0,
+  "y": 17.0,
+  "w": 455,
+  "h": 481,
+  "author": "Olga Shcherbytska",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-4._24_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1166754_(Miralem_Pjani%C4%87,_Pedri,_Philippe_Coutinho).jpg"
+ },
+ "bruno-fernandes--sporting-cp": {
+  "x": 44.0,
+  "y": 15.0,
+  "w": 601,
+  "h": 900,
+  "author": "Alexander Veprev",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_2018_(cropped).jpg",
+  "other": "with Portugal, 2018"
+ },
+ "marcus-thuram--inter": {
+  "x": 60.0,
+  "y": 17.0,
+  "w": 567,
+  "h": 814,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MARCUS_THURAM_-_INTER_MILAN_vs_SALZBURG.jpg"
+ },
+ "loris-karius--mainz": {
+  "x": 55.0,
+  "y": 14.0,
+  "w": 606,
+  "h": 900,
+  "author": "Fuguito",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loris-Karius-2015-07.jpg"
+ },
+ "danilho-doekhi--union-berlin": {
+  "none": "too blurry"
+ },
+ "antonio-adan--sporting-cp": {
+  "x": 53.0,
+  "y": 16.0,
+  "w": 541,
+  "h": 900,
+  "author": "Анна Нэсси",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antonio_Ad%C3%A1n.jpg",
+  "other": "with Atlético Madrid, 2019"
+ },
+ "fernando-pacheco--alaves": {
+  "x": 58.0,
+  "y": 32.0,
+  "w": 534,
+  "h": 900,
+  "author": "JulioTFP",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fernando_Pacheco.jpg",
+  "other": "in 2014"
+ },
+ "jean-philippe-gbamin--everton": {
+  "x": 53.0,
+  "y": 30.0,
+  "w": 586,
+  "h": 900,
+  "author": "SonoGrazy",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Gbamin_(cropped).jpg",
+  "other": "with CSKA Moscow, 2022"
+ },
+ "josuha-guilavogui--atletico-madrid": {
+  "x": 50.0,
+  "y": 11.0,
+  "w": 537,
+  "h": 900,
+  "author": "Liondartois",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Josuha_Guilavogui_(Wolfsburg).JPG",
+  "other": "with Wolfsburg, 2014"
+ },
+ "endrick--real-madrid": {
+  "x": 62.0,
+  "y": 10.0,
+  "w": 674,
+  "h": 900,
+  "author": "NullReason",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24-2.jpg",
+  "other": "with Palmeiras, 2024"
+ },
+ "jese--psg": {
+  "x": 52.0,
+  "y": 20.0,
+  "w": 900,
+  "h": 894,
+  "author": "Sandro Halank, Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93018.jpg"
+ },
+ "gabriel-barbosa--inter": {
+  "x": 47.0,
+  "y": 32.0,
+  "w": 900,
+  "h": 762,
+  "author": "Marcelo Camargo/Agência Brasil",
+  "licence": "CC BY 3.0 br",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Barbosa_2016b.jpg",
+  "other": "with Brazil, 2016"
+ },
+ "willem-geubbels--monaco": {
+  "x": 72.0,
+  "y": 16.0,
+  "w": 900,
+  "h": 638,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RB_Salzburg_gegen_AS_Monaco_(Testspiel,_3._Juli_2021)_35.jpg"
+ },
+ "juan-cuadrado--chelsea": {
+  "x": 50.0,
+  "y": 22.0,
+  "w": 600,
+  "h": 900,
+  "author": "@cfcunofficial (Chelsea Debs) London",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16667440476).jpg"
+ },
+ "mattia-caldara--ac-milan": {
+  "x": 49.0,
+  "y": 18.0,
+  "w": 720,
+  "h": 900,
+  "author": "Original:  Ago76 / Derivative work:  Danyele",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mattia_Caldara_01_(edited).jpg",
+  "other": "with Atalanta, 2016"
+ },
+ "vitor-reis--man-city": {
+  "x": 60.0,
+  "y": 22.0,
+  "w": 675,
+  "h": 900,
+  "author": "NullReason",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vitor-Reis-Palmeiras-Sao-Paulo-ago24-2_(cropped).jpg",
+  "other": "with Palmeiras, 2024"
+ },
+ "andrew-robertson--liverpool": {
+  "x": 54.0,
+  "y": 16.0,
+  "w": 693,
+  "h": 900,
+  "author": "Антон Зайцев",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liver-RM_(10).jpg"
+ },
+ "berat-djimsiti--atalanta": {
+  "x": 66.0,
+  "y": 13.0,
+  "w": 360,
+  "h": 530,
+  "author": "Ago76",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Berat_Djimsiti_01_(cropped).JPG"
+ },
+ "ilaix-moriba--rb-leipzig": {
+  "x": 35.0,
+  "y": 28.0,
+  "w": 668,
+  "h": 900,
+  "author": "Mamadou Saliou Barry - Fédération Guinéenne de football",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilaixmoriba_(cropped).jpg",
+  "other": "with Guinea, 2023"
+ },
+ "florian-neuhaus--monchengladbach": {
+  "x": 54.0,
+  "y": 16.0,
+  "w": 881,
+  "h": 900,
+  "author": "Sven Mandel",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2022128161226_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_1498_-_B70I7609_(cropped).jpg"
+ },
+ "otavio--porto": {
+  "none": "only team line-ups, or crops under 280px wide"
+ }
+}

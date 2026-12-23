@@ -3,37 +3,25 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Deadline Day</title>
-<meta name="description" content="Two decades of European soccer transfers, adjusted for inflation.">
+<meta name="description" content="Two decades of European soccer transfers, season by season, with signings since 2010 graded.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Deadline Day">
+<meta property="og:description" content="Two decades of European soccer transfers, season by season, with signings since 2010 graded.">
+<meta property="og:image" content="/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c1216">
 </head>
 <body>
-<main id="app">
-  <section id="stage" aria-label="Map of transfers">
-    <canvas id="map"></canvas>
-    <header>
-      <h1>Deadline Day</h1>
-      <p id="tagline"></p>
-    </header>
-    <div id="season" aria-live="polite"></div>
-    <div id="legend"></div>
-    <div id="tip" hidden></div>
-  </section>
-  <section id="time" aria-label="Season">
-    <button id="play" type="button">Play</button>
-    <div id="bars" role="group" aria-label="Spending by season"></div>
-  </section>
-  <aside id="panel">
-    <div class="controls">
-      <input id="search" list="clubs" placeholder="Find a club" aria-label="Find a club" autocomplete="off">
-      <datalist id="clubs"></datalist>
-      <div class="seg" id="kind"><button type="button" data-v="0">Paid</button><button type="button" data-v="1">Free</button></div>
-      <div class="seg" id="money"><button type="button" data-v="adj">Adjusted</button><button type="button" data-v="raw">As paid</button></div>
-    </div>
-    <div id="club"></div>
-    <nav id="tabs"></nav>
-    <p id="note"></p>
-    <ol id="list"></ol>
-  </aside>
-</main>
+<header id="top">
+  <a class="logo" href="#/season">Deadline Day</a>
+  <nav id="nav" aria-label="Main"></nav>
+  <input id="search" list="names" placeholder="Find a club" aria-label="Find a club" autocomplete="off">
+  <datalist id="names"></datalist>
+  <div id="currency" aria-label="Currency"></div>
+</header>
+<main id="page"></main>
+<footer><a href="#/credits">Photo credits and sources</a></footer>
+<dialog id="deal" aria-label="Transfer details"></dialog>
 <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

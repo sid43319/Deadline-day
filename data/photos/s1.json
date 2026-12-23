@@ -1,0 +1,311 @@
+{
+ "luis-figo--barcelona": {
+  "x": 54.0,
+  "y": 20.0,
+  "w": 550,
+  "h": 615,
+  "author": "Arie R.",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Luis_Figo.jpg",
+  "other": "with Portugal, 2006"
+ },
+ "hernan-crespo--parma": {
+  "x": 52.0,
+  "y": 35.0,
+  "w": 399,
+  "h": 647,
+  "author": "Unknown authorUnknown author",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Crespo_-_07FEB2007_-_Francia_-_presidencia-govar.jpg",
+  "other": "with Argentina, 2007"
+ },
+ "hernan-crespo--lazio": {
+  "x": 48.0,
+  "y": 45.0,
+  "w": 377,
+  "h": 456,
+  "author": "unknown (cropped by fr:User:44Charles)",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Crespo_-_07FEB2007_-_Francia_-_presidencia-govar-bis.jpg",
+  "other": "with Argentina, 2007"
+ },
+ "hernan-crespo--inter": {
+  "x": 52.0,
+  "y": 15.0,
+  "w": 596,
+  "h": 900,
+  "author": "Luigi Inter",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CrespoInter.jpg"
+ },
+ "nicolas-anelka--real-madrid": {
+  "x": 45.0,
+  "y": 14.0,
+  "w": 370,
+  "h": 534,
+  "author": "Рыбакова Елена",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Anelka_2008.jpg",
+  "other": "with Chelsea, 2008"
+ },
+ "marc-overmars--arsenal": {
+  "none": "only a 150px photo exists"
+ },
+ "zinedine-zidane--juventus": {
+  "x": 56.0,
+  "y": 21.0,
+  "w": 540,
+  "h": 540,
+  "author": "Philippe Roos from Strasbourg",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zidane_(32090133204).jpg",
+  "other": "with France, 1998"
+ },
+ "gianluigi-buffon--parma": {
+  "x": 44.0,
+  "y": 25.0,
+  "w": 310,
+  "h": 458,
+  "author": "Unknown authorUnknown author",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannavaro,_Buffon,_Italia-Paraguay_1998_(cropped).jpg",
+  "other": "with Italy, 1998"
+ },
+ "gaizka-mendieta--valencia": {
+  "x": 53.0,
+  "y": 20.0,
+  "w": 621,
+  "h": 900,
+  "author": "Merengot",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mendieta_95-96.jpg"
+ },
+ "pavel-nedved--lazio": {
+  "x": 48.0,
+  "y": 13.0,
+  "w": 623,
+  "h": 900,
+  "author": "Pavel Lebeda",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pavel_Nedv%C4%9Bd.jpg",
+  "other": "with Czech Republic, 2006"
+ },
+ "juan-sebastian-veron--lazio": {
+  "x": 33.0,
+  "y": 12.0,
+  "w": 546,
+  "h": 900,
+  "author": "luiginter",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_seba_veron.JPG",
+  "other": "with Inter, 2005"
+ },
+ "gabriel-batistuta--fiorentina": {
+  "x": 43.0,
+  "y": 16.0,
+  "w": 400,
+  "h": 600,
+  "author": "Roberto Vicario",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Omar_Batistuta.jpg",
+  "other": "holding his old Fiorentina shirt, after retiring"
+ },
+ "rio-ferdinand--leeds": {
+  "x": 64.0,
+  "y": 34.0,
+  "w": 900,
+  "h": 600,
+  "author": "Gordon Flood",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2008.02.16_Man_Utd_vs_Arsenal_(2).jpg",
+  "other": "with Man United, 2008"
+ },
+ "ronaldo--inter": {
+  "x": 48.0,
+  "y": 37.0,
+  "w": 432,
+  "h": 648,
+  "author": "Milly barzellai",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronaldo_2002_cropped.jpg",
+  "other": "with Brazil, 2002"
+ },
+ "fabio-cannavaro--parma": {
+  "x": 18.0,
+  "y": 27.0,
+  "w": 592,
+  "h": 458,
+  "author": "Unknown authorUnknown author",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannavaro,_Buffon,_Italia-Paraguay_1998.jpg",
+  "other": "with Italy, 1998"
+ },
+ "david-beckham--man-united": {
+  "x": 46.0,
+  "y": 22.0,
+  "w": 900,
+  "h": 788,
+  "author": "Original:  Michael Cairns\nDerivative work:  Danyele",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1999_FA_Cup_Final_Beckham_corner_(cropped).jpg"
+ },
+ "damien-duff--blackburn": {
+  "x": 42.0,
+  "y": 16.0,
+  "w": 900,
+  "h": 757,
+  "author": "Nick",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Damien_Duff_Fulham_v_WBA_2012.jpg",
+  "other": "with Fulham, 2012"
+ },
+ "alessandro-nesta--lazio": {
+  "x": 43.0,
+  "y": 56.0,
+  "w": 700,
+  "h": 525,
+  "author": "Paul Blank",
+  "licence": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Nesta.jpg",
+  "other": "around 2005"
+ },
+ "adriano--parma": {
+  "x": 62.0,
+  "y": 22.0,
+  "w": 528,
+  "h": 746,
+  "author": "No machine-readable author provided. Olimor assumed (based on copyright claims).",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Adriano_Leite_Ribeiro_2006.jpg",
+  "other": "with Brazil, 2006"
+ },
+ "didier-drogba--marseille": {
+  "x": 49.0,
+  "y": 22.0,
+  "w": 600,
+  "h": 900,
+  "author": "Cdk92",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_pose_pour_Airness.jpg",
+  "other": "in 2004"
+ },
+ "ricardo-carvalho--porto": {
+  "x": 34.0,
+  "y": 15.0,
+  "w": 589,
+  "h": 900,
+  "author": "Jan S0L0",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carvalho_in_2010-11_Real_Madrid.jpg",
+  "other": "with Real Madrid, 2010"
+ },
+ "emerson--roma": {
+  "none": "not sure which Emerson"
+ },
+ "shaun-wright-phillips--man-city": {
+  "x": 39.0,
+  "y": 20.0,
+  "w": 357,
+  "h": 779,
+  "author": "Roger Goraczniak",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaun_Wright-Phillips_-_Man_City.jpg"
+ },
+ "michael-owen--real-madrid": {
+  "x": 26.0,
+  "y": 37.0,
+  "w": 675,
+  "h": 900,
+  "author": "emphasis",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Michaelowenfull.jpg"
+ },
+ "alberto-gilardino--parma": {
+  "x": 26.0,
+  "y": 29.0,
+  "w": 484,
+  "h": 900,
+  "author": "Andrew",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilardino_Lazio_Fiorentina.jpg",
+  "other": "with Fiorentina, 2008"
+ },
+ "andriy-shevchenko--ac-milan": {
+  "x": 69.0,
+  "y": 20.0,
+  "w": 640,
+  "h": 739,
+  "author": "Original:  Anastasiya Fedorenko / Derivative work:  Danyele",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Andriy_Shevchenko_-_2004_-_AC_Milan_(3).jpg"
+ },
+ "michael-carrick--tottenham": {
+  "x": 48.0,
+  "y": 23.0,
+  "w": 547,
+  "h": 900,
+  "author": "Austin Osuide",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Carrick.jpg",
+  "other": "with Man United, 2006"
+ },
+ "wayne-rooney--everton": {
+  "x": 51.0,
+  "y": 19.0,
+  "w": 900,
+  "h": 506,
+  "author": "Everton Football Club",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_-_Everton_Football_Club.jpg"
+ },
+ "mahamadou-diarra--lyon": {
+  "x": 50.0,
+  "y": 48.0,
+  "w": 520,
+  "h": 900,
+  "author": "Florian K",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahamadou_Diarra.JPG",
+  "other": "around 2007"
+ },
+ "ronaldinho-gaucho--psg": {
+  "x": 54.0,
+  "y": 42.0,
+  "w": 675,
+  "h": 900,
+  "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+  "licence": "CC BY-SA 2.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho061115.jpg",
+  "other": "with Brazil, 2006"
+ },
+ "samuel-eto-o--mallorca": {
+  "x": 46.0,
+  "y": 43.0,
+  "w": 378,
+  "h": 424,
+  "author": "Darz Mol",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Samuel-Etoo-7-5-2006.jpg",
+  "other": "with Barcelona, 2006"
+ },
+ "michael-essien--lyon": {
+  "x": 45.0,
+  "y": 12.0,
+  "w": 695,
+  "h": 900,
+  "author": "Ultraslansi",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Essien_Real_Madrid.JPG",
+  "other": "with Real Madrid, 2013"
+ },
+ "sergio-ramos--sevilla": {
+  "x": 48.0,
+  "y": 27.0,
+  "w": 676,
+  "h": 900,
+  "author": "Darz Mol",
+  "licence": "CC BY-SA 2.5 es",
+  "page": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_10mar2007.jpg",
+  "other": "with Real Madrid, 2007"
+ }
+}

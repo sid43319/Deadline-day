@@ -72,11 +72,11 @@ def run(deals, clubs, src, factor):
                 t[0] += 3 if f > s else f == s; t[1] += f - s; t[2] += f
         elif g["round"].lower() == "final" and hg != ag:
             finals[comp, y] = h if hg > ag else a
-    finish, trophies = {}, defaultdict(list)
+    finish, trophies, home = {}, defaultdict(list), {}
     for (comp, y), t in table.items():
         order = sorted(t, key=lambda c: t[c], reverse=True)
         for i, c in enumerate(order):
-            finish[c, y] = (i + 1, len(order))
+            finish[c, y] = (i + 1, len(order)); home[c, y] = comp
         if not (comp == "NL1" and y == 2019):       # abandoned, no champion
             trophies[order[0], y].append("league")
     for (comp, y), c in finals.items():
@@ -115,7 +115,7 @@ def run(deals, clubs, src, factor):
             continue
         pid, c, start = d["pid"], d["to"], d["date"]
         out = deals[d["exit"]] if d["exit"] >= 0 else None
-        end = out["date"] if out else DATA_END
+        end = out["date"] if out else d["rejoined"] or DATA_END
         first = season_of(start)
         seen = [y for y in SEASONS if first <= y <= season_of(end) and matches[c, y]]
         hidden = [y for y in range(first, 2012)]
@@ -157,7 +157,7 @@ def run(deals, clubs, src, factor):
                 winning += share * sum(TROPHY[k] for k in t)
                 won += [(k, y) for k in t]
             won.sort(key=lambda t: t[1])
-        here = p.get("current_club_id") and src.club.get(p["current_club_id"]) == c and not out and \
+        here = p.get("current_club_id") and src.club.get(p["current_club_id"]) == c and not out and not d["rejoined"] and \
             int(p["last_season"]) >= 2025
         back = out["adj"] if out else (src.value_at(pid, DATA_END) or 0) * 0.8 if here else 0
         value_then = (src.value_at(pid, start) or 0) * factor[d["year"]]
@@ -167,13 +167,13 @@ def run(deals, clubs, src, factor):
         time = min(max(years_between(start, DATA_END), 1), 5)
         rows.append(dict(i=i, football=math.log1p(football / stay ** 0.6), winning=winning / stay ** 0.5,
                          money=math.copysign(math.sqrt(abs(back - cost)), back - cost),
-                         x=[1, math.log1p(cost), math.log1p(size), math.log(time)],
+                         x=[math.log1p(cost), math.log1p(size), math.log(time), *(home[c, base] == l for l in sorted(LEAGUES))],
                          mins=mins_total, ga=ga_total, won=won, here=bool(here),
                          partial=first < 2012, cost=cost,
                          lost=bool(out and out["kind"] == 1 and (src.value_at(pid, end) or 0) * factor[min(out["year"], 2025)] >= LOST_VALUE), seasons=len([1 for m in got.values() if m[0] >= 450])))
 
-    # Compare each signing with what clubs of that size usually get for that price.
-    X = np.array([r["x"] for r in rows])
+    # Compare each signing with what clubs of that size, in that league, usually get for that price.
+    X = np.array([r["x"] for r in rows], dtype=float)
     for k in WEIGHTS:
         Y = np.array([r[k] for r in rows])
         beta, *_ = np.linalg.lstsq(X, Y, rcond=None)
@@ -186,7 +186,11 @@ def run(deals, clubs, src, factor):
         money = r["z_money"]
         if money < 0:               # losing money matters less the better the player did
             money *= min(max(1 - 0.6 * r["z_football"] - 0.2 * r["z_winning"], 0.15), 1)
-        r["score"] = sum(w * (money if k == "money" else r["z_" + k]) for k, w in WEIGHTS.items())
+        winning = r["z_winning"]
+        if winning > 0:             # medals count only as far as the player earned them
+            winning *= min(max(0.5 + 0.5 * r["z_football"], 0), 1)
+        parts = {"football": r["z_football"], "winning": winning, "money": money}
+        r["score"] = sum(w * parts[k] for k, w in WEIGHTS.items())
     overall = normal_scores([r["score"] for r in rows])
     for r, v in zip(rows, overall): r["score"] = float(v)
     rows.sort(key=lambda r: r["cost"])

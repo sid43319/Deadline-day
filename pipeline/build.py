@@ -37,6 +37,20 @@ def load_clubs():
     return clubs, index
 
 
+def top_flight(clubs, index, source):
+    """Every season each club spent in one of the seven leagues, so relegated clubs are kept."""
+    seen = defaultdict(set)
+    for path in (ROOT / "data/raw").glob("*.csv"):
+        for r in csv.DictReader(path.open(encoding="utf8")):
+            if FIRST <= int(r["year"]) <= RAW_LAST:
+                seen[index[plain(r["club_name"])]].add(int(r["year"]))
+    for club, year in source.in_league:
+        if RAW_LAST < year <= LAST:
+            seen[club].add(year)
+    for i, c in enumerate(clubs):
+        c["top"] = sorted(seen[i])
+
+
 def load_rows(index):
     rows, seen = [], set()
     for path in sorted((ROOT / "data/raw").glob("*.csv")):
@@ -122,6 +136,8 @@ def main():
     deals += source.new_deals(RAW_LAST + 1, LAST, have)
     source.identify(deals)
 
+    top_flight(clubs, index, source)
+
     # Inflation: average of the season's biggest fees, smoothed over three seasons.
     fees = defaultdict(list)
     for d in deals:
@@ -137,21 +153,33 @@ def main():
     exits = defaultdict(list)
     for i, d in enumerate(deals):
         if d["from"] >= 0 and d["kind"] != LOAN_FEE:
-            exits[d["player"], d["from"]].append(i)
+            exits[d["pid"] or d["player"], d["from"]].append(i)
+            if d["pid"]:
+                exits[d["player"], d["from"]].append(i)
+    joins = defaultdict(list)
     for d in deals:
-        d["exit"] = -1
+        if d["to"] >= 0 and d["kind"] != LOAN_FEE:
+            joins[d["pid"] or d["player"], d["to"]].append(d)
+    for d in deals:
+        d["exit"], d["rejoined"] = -1, None
         if d["to"] < 0 or d["kind"] == LOAN_FEE:
             continue
         when = (d["year"], d["winter"])
         options = []
-        for i in exits[d["player"], d["to"]]:
+        for i in exits[d["pid"] or d["player"], d["to"]] or exits[d["player"], d["to"]]:
             e = deals[i]
             same_person = d["age"] is None or e["age"] is None or \
                 abs((e["age"] - d["age"]) - (e["year"] - d["year"])) <= 1
             if (e["year"], e["winter"]) > when and same_person:
                 options.append(((e["year"], e["winter"]), i))
         if options:
-            d["exit"] = min(options)[1]
+            left, i = min(options)
+            # Signed again before that exit? Then it belongs to the later spell, and we never saw this one end.
+            again = [e["date"] for e in joins[d["pid"] or d["player"], d["to"]] if when < (e["year"], e["winter"]) <= left]
+            if again:
+                d["rejoined"] = min(again)
+            else:
+                d["exit"] = i
 
     grades = grade.run(deals, clubs, source, factor)
 
@@ -160,11 +188,14 @@ def main():
         "factor": {y: round(f, 3) for y, f in sorted(factor.items())},
         "deals": [[d["player"], d["age"], d["pos"], d["from"], d["to"], d["other_name"], d["year"],
                    d["winter"], d["kind"], round(d["fee"], 2), round(d["adj"], 1), d["exit"],
-                   grades.get(i)] for i, d in enumerate(deals)],
+                   grades.get(i),
+                   round(source.value_at(d["pid"], d["date"]) or 0, 1) if d["pid"] else 0] for i, d in enumerate(deals)],
     }
     target = ROOT / "web/public/data.json"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
+    draft = target.with_suffix(".tmp")
+    draft.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
+    draft.replace(target)
 
     print(len(deals), "deals", Counter(d["kind"] for d in deals), f"{target.stat().st_size/1e6:.1f} MB")
     print("factor", out["factor"])

@@ -1,0 +1,393 @@
+{
+ "casemiro--real-madrid": {
+  "x": 42.0,
+  "y": 13.0,
+  "w": 800,
+  "h": 557,
+  "author": "Hadi Abyar",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Al_Jazira_Club_v_Real_Madrid_CF,_13_December_2017_-_16.jpg"
+ },
+ "vinicius-junior--real-madrid": {
+  "x": 55.0,
+  "y": 8.0,
+  "w": 744,
+  "h": 900,
+  "author": "All-Pro Reels",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vinicius_Jr_2018_(cropped).jpg"
+ },
+ "raphael-varane--real-madrid": {
+  "x": 32.0,
+  "y": 14.0,
+  "w": 900,
+  "h": 600,
+  "author": "katabasis",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Varane_au_Real_(2).jpg"
+ },
+ "kylian-mbappe--real-madrid": {
+  "x": 57.0,
+  "y": 10.0,
+  "w": 543,
+  "h": 883,
+  "author": "SdHb",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_at_Real_Madrid%27s_game_versus_Juventus_Turin_on_22_October_2025.jpeg"
+ },
+ "daniel-carvajal--real-madrid": {
+  "x": 50.0,
+  "y": 15.0,
+  "w": 900,
+  "h": 600,
+  "author": "Olga Shcherbytska",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A0%D0%B5%D0%B0%D0%BB%C2%BB_-_%C2%AB%D0%9B%D0%B8%D0%B2%D0%B5%D1%80%D0%BF%D1%83%D0%BB%D1%8C%C2%BB_3-1._26_%D0%BC%D0%B0%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_873494.jpg"
+ },
+ "ivan-rakitic--barcelona": {
+  "x": 56.0,
+  "y": 10.0,
+  "w": 900,
+  "h": 704,
+  "author": "www.realvalladolid.es",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Real_Valladolid_-_FC_Barcelona,_2018-08-25_(71).jpg"
+ },
+ "marc-andre-ter-stegen--barcelona": {
+  "x": 55.0,
+  "y": 28.0,
+  "w": 762,
+  "h": 900,
+  "author": "EKSRX",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc-Andr%C3%A9_ter_Stegen_(FC_Barcelona),_Mattias_Ekstr%C3%B6m_(EKS)_(20910648614)_(cropped).jpg"
+ },
+ "jan-oblak--atletico-madrid": {
+  "x": 54.0,
+  "y": 16.0,
+  "w": 647,
+  "h": 900,
+  "author": "Анна Нэсси",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
+ },
+ "vitolo--sevilla": {
+  "x": 39.0,
+  "y": 7.0,
+  "w": 363,
+  "h": 710,
+  "author": "Aleksandr Osipov from Ukraine",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Vitolo.jpg"
+ },
+ "diego-carlos--sevilla": {
+  "x": 70.0,
+  "y": 7.0,
+  "w": 542,
+  "h": 900,
+  "author": "James Boyes from UK",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Diego_Carlos_(Nantes)_(cropped).jpg",
+  "other": "with Nantes, 2018"
+ },
+ "grzegorz-krychowiak--sevilla": {
+  "x": 51.0,
+  "y": 8.0,
+  "w": 408,
+  "h": 734,
+  "author": "Вячеслав Евдокимов",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zenit-Sevilla_(8).jpg"
+ },
+ "ivan-rakitic--sevilla": {
+  "x": 55.0,
+  "y": 14.0,
+  "w": 646,
+  "h": 900,
+  "author": "Gabriel Corbacho",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ivan_Rakitic.jpg"
+ },
+ "giorgi-mamardashvili--valencia": {
+  "x": 86.0,
+  "y": 24.0,
+  "w": 900,
+  "h": 891,
+  "author": "Timmy96",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(1).jpg",
+  "other": "with Liverpool, 2026"
+ },
+ "neto--valencia": {
+  "x": 56.0,
+  "y": 12.0,
+  "w": 685,
+  "h": 900,
+  "author": "Дмитрий Пукалик",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Norberto_Murara_Neto_2019.jpg"
+ },
+ "pablo-sarabia--sevilla": {
+  "x": 84.0,
+  "y": 23.0,
+  "w": 900,
+  "h": 731,
+  "author": "Эдгар Брещанов",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sevilla-SM_(2).jpg"
+ },
+ "martin-montoya--valencia": {
+  "x": 48.0,
+  "y": 11.0,
+  "w": 675,
+  "h": 900,
+  "author": "Castroquini Foto realizada por Javier Segura (@castroquini en Twitter)",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_19_Martin_Montoya.jpg",
+  "other": "with Barcelona, 2012"
+ },
+ "chris-smalling--man-united": {
+  "x": 42.0,
+  "y": 17.0,
+  "w": 529,
+  "h": 781,
+  "author": "Chris_Smalling_and_Wes_Brown.jpg: Andrea Sartorati\nderivative work: Matej.becks ",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Smalling_and_Wes_Brown_cropped.jpg"
+ },
+ "david-de-gea--man-united": {
+  "x": 46.0,
+  "y": 18.0,
+  "w": 627,
+  "h": 900,
+  "author": "Ardfern",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:De_Gea_(ManUtd).jpg"
+ },
+ "miranda--atletico-madrid": {
+  "x": 53.0,
+  "y": 13.0,
+  "w": 544,
+  "h": 900,
+  "author": "LauraHale",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Miranda_v_Real_Madrid_2013.jpg"
+ },
+ "zlatan-ibrahimovic--man-united": {
+  "x": 48.0,
+  "y": 14.0,
+  "w": 533,
+  "h": 900,
+  "author": "Original:  Ardfern\nDerivative work:  Danyele",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Zorya_Luhansk,_September_2016_(08)_-_Zlatan_Ibrahimovi%C4%87_(edited).jpg"
+ },
+ "bruno-fernandes--man-united": {
+  "x": 47.0,
+  "y": 22.0,
+  "w": 900,
+  "h": 863,
+  "author": "Jahrenvisuals",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg"
+ },
+ "ederson--man-city": {
+  "x": 26.0,
+  "y": 13.0,
+  "w": 900,
+  "h": 601,
+  "author": "Brad Tutterow",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ederson_Moraes_(36243872090)_(cropped).jpg"
+ },
+ "roberto-soldado--valencia": {
+  "x": 22.0,
+  "y": 7.0,
+  "w": 596,
+  "h": 900,
+  "author": "Carlos RM",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soldado_vs_Juanfran.jpg"
+ },
+ "robin-van-persie--man-united": {
+  "x": 53.0,
+  "y": 34.0,
+  "w": 506,
+  "h": 564,
+  "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_(8400990621)_(cropped).jpg",
+  "other": "in Man United club suit, 2013"
+ },
+ "jordi-alba--barcelona": {
+  "x": 20.0,
+  "y": 22.0,
+  "w": 900,
+  "h": 600,
+  "author": "Olga Shcherbytska",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1289303.jpg"
+ },
+ "oleksandr-zinchenko--man-city": {
+  "x": 59.0,
+  "y": 7.0,
+  "w": 562,
+  "h": 900,
+  "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinchenko_2018.jpg"
+ },
+ "gabriel-jesus--man-city": {
+  "x": 49.0,
+  "y": 32.0,
+  "w": 603,
+  "h": 602,
+  "author": "TNT Sports Brasil",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Jesus_fala_sobre_elimina%C3%A7%C3%A3o_do_Manchester_City_Aprendizado_0-2_screenshot.png"
+ },
+ "mohamed-salah--liverpool": {
+  "x": 63.0,
+  "y": 22.0,
+  "w": 491,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_33.jpg"
+ },
+ "sadio-mane--liverpool": {
+  "x": 39.0,
+  "y": 9.0,
+  "w": 503,
+  "h": 900,
+  "author": "Werner100359",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_52.jpg"
+ },
+ "william-saliba--arsenal": {
+  "x": 49.0,
+  "y": 30.0,
+  "w": 599,
+  "h": 900,
+  "author": "Chensiyuan",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_william_saliba_arsenal_2025_(cropped).jpg"
+ },
+ "martin-odegaard--arsenal": {
+  "x": 52.0,
+  "y": 25.0,
+  "w": 675,
+  "h": 900,
+  "author": "Maryland GovPics",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_(1)_(cropped).jpg"
+ },
+ "matteo-guendouzi--arsenal": {
+  "x": 55.0,
+  "y": 24.0,
+  "w": 744,
+  "h": 900,
+  "author": "Chensiyuan",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_Matt%C3%A9o_Guendouzi_2018_(cropped).jpg"
+ },
+ "thibaut-courtois--chelsea": {
+  "x": 36.0,
+  "y": 30.0,
+  "w": 600,
+  "h": 900,
+  "author": "CFC Unofficial (Debs)",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_QPR_1_(15501073117).jpg"
+ },
+ "cesar-azpilicueta--chelsea": {
+  "x": 64.0,
+  "y": 39.0,
+  "w": 900,
+  "h": 900,
+  "author": "@cfcunofficial (Chelsea Debs) London",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16071081214).jpg"
+ },
+ "cole-palmer--chelsea": {
+  "x": 50.0,
+  "y": 13.0,
+  "w": 479,
+  "h": 900,
+  "author": "Crusadaer",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cole_Palmer_(Chelsea)_vs_Leicester_City,_9th_March_2025_(cropped).jpg"
+ },
+ "ryan-gravenberch--liverpool": {
+  "x": 51.0,
+  "y": 7.0,
+  "w": 495,
+  "h": 900,
+  "author": "Timmy96",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(4)_(cropped).jpg"
+ },
+ "david-raya--arsenal": {
+  "x": 51.0,
+  "y": 24.0,
+  "w": 609,
+  "h": 900,
+  "author": "Supporterhéninois",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Arsenal_FC_(03-10-2023)_21_(cropped).jpg"
+ },
+ "gabriel-martinelli--arsenal": {
+  "x": 53.0,
+  "y": 15.0,
+  "w": 600,
+  "h": 900,
+  "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Martinelli_2020.jpg"
+ },
+ "christian-eriksen--tottenham": {
+  "x": 48.0,
+  "y": 18.0,
+  "w": 499,
+  "h": 528,
+  "author": "Дмитрий Голубович",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eriksen20162(cropped).jpg"
+ },
+ "dele-alli--tottenham": {
+  "x": 58.0,
+  "y": 17.0,
+  "w": 600,
+  "h": 900,
+  "author": "Дмитрий Голубович",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alli(cropped)2016.jpg"
+ },
+ "eric-dier--tottenham": {
+  "x": 51.0,
+  "y": 21.0,
+  "w": 586,
+  "h": 900,
+  "author": "https://www.flickr.com/photos/cfcunofficial/",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eric_Dier_01-03-2015_2.jpg"
+ },
+ "heung-min-son--tottenham": {
+  "x": 52.0,
+  "y": 11.0,
+  "w": 825,
+  "h": 787,
+  "author": "Дмитрий Голубович",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_2016.jpg"
+ },
+ "gary-cahill--chelsea": {
+  "x": 57.0,
+  "y": 16.0,
+  "w": 503,
+  "h": 900,
+  "author": "https://www.flickr.com/photos/cfcunofficial/",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gary_Cahill_27-09-2014_1.jpg"
+ }
+}

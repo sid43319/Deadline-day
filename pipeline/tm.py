@@ -60,6 +60,11 @@ class Source:
         for v in self.values.values():
             v.sort()
 
+    def side(self, m, end):
+        """Club at one end of a move. Ids first: the same club appears under several short names."""
+        known = self.club.get(m[f"{end}_club_id"])
+        return self.resolve(m[f"{end}_club_name"]) if known is None else known
+
     def value_at(self, pid, iso):
         v = self.values.get(pid)
         if not v:
@@ -68,16 +73,16 @@ class Source:
         return v[max(i - 1, 0)][1]
 
     def is_loan(self, pid, m):
-        """A zero-fee move is a loan if the player goes back to the same club within two years."""
+        """A zero-fee move is a loan if the player goes back to the same club within three years."""
         return any(b["from_club_id"] == m["to_club_id"] and b["to_club_id"] == m["from_club_id"]
                    and m["transfer_date"] < b["transfer_date"]
-                   and years_between(m["transfer_date"], b["transfer_date"]) < 2.1
+                   and years_between(m["transfer_date"], b["transfer_date"]) < 3.1
                    and not float(b["transfer_fee"] or 0) for b in self.moves[pid])
 
     def was_loan_return(self, pid, m):
         return any(b["from_club_id"] == m["to_club_id"] and b["to_club_id"] == m["from_club_id"]
                    and b["transfer_date"] < m["transfer_date"]
-                   and years_between(b["transfer_date"], m["transfer_date"]) < 2.1
+                   and years_between(b["transfer_date"], m["transfer_date"]) < 3.1
                    and not float(b["transfer_fee"] or 0) for b in self.moves[pid])
 
     def kind(self, pid, m):
@@ -95,7 +100,7 @@ class Source:
                 if not first <= y <= last:
                     continue
                 kind = self.kind(pid, m)
-                a, b = self.resolve(m["from_club_name"]), self.resolve(m["to_club_name"])
+                a, b = self.side(m, "from"), self.side(m, "to")
                 if kind is None or a == b or not ((a, y) in self.in_league or (b, y) in self.in_league):
                     continue
                 p = self.players.get(pid, {})
@@ -127,8 +132,8 @@ class Source:
             d["date"] = f"{y + 1}-01-15" if d["winter"] else f"{y}-07-15"
             name = self.plain(d["player"])
             for pid, m in by_name.get((name, f"{y % 100:02d}/{(y + 1) % 100:02d}"), []):
-                if d["to"] >= 0 and self.resolve(m["to_club_name"]) == d["to"] or \
-                   d["to"] < 0 and self.resolve(m["from_club_name"]) == d["from"]:
+                if d["to"] >= 0 and self.side(m, "to") == d["to"] or \
+                   d["to"] < 0 and self.side(m, "from") == d["from"]:
                     d["pid"], d["date"] = pid, m["transfer_date"]
                     break
             else:
