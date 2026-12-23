@@ -32,6 +32,9 @@ function seasonPage() {
   const totals = Array.from({ length: last - first + 1 }, (_, i) =>
     deals.reduce((s, d) => s + (d.year === first + i && d.kind === PAID && d.to >= 0 ? fee(d) : 0), 0));
   const top = Math.max(...totals), bought = list.filter(d => d.to >= 0);
+  const ungraded = year < 2010 ? 'No grades this far back: they need minutes, goals and trophies, and our match data only starts in 2012.'
+    : year < 2012 ? 'Some signings have no grade, because our match data only starts in 2012.'
+    : year === last ? 'No grades yet: it’s too early to judge these signings.' : '';
   page.innerHTML = `
     <div class="seasonbar">
       <button type="button" class="step" data-year="${year - 1}" ${year === first ? 'disabled' : ''} aria-label="Previous season">‹</button>
@@ -42,10 +45,11 @@ function seasonPage() {
       ${seg('kind', kind, [[PAID, 'Paid'], [FREE, 'Free']])}
     </div>
     <h2>${kind === FREE ? 'Biggest names to move for free' : 'Biggest signings'}</h2>
+    ${ungraded ? `<p class="lead">${ungraded}</p>` : ''}
     ${bento(list, 'from')}
     <div class="split">
       <section><h2>${kind === FREE ? 'Where they went' : 'Where the money went'}</h2>
-        <p class="lead">${kind === FREE ? `${bought.length} free transfers` : `${money(totals[year - first])} spent on ${bought.length} players`} across the seven leagues. The map shows the ${innerWidth < 700 ? 'five' : 'ten'} biggest moves.</p>
+        <p class="lead">${kind === FREE ? `${bought.length} free transfers` : `${money(totals[year - first])} spent on ${bought.length} players`} across the seven leagues. The map shows the ${innerWidth < 700 ? 'three' : 'six'} biggest moves.</p>
         <div id="map"></div></section>
       <section><h2>The next 20</h2><ol class="rows">${list.slice(5, 25).map((d, i) => row(d, i + 6)).join('')}</ol></section>
     </div>

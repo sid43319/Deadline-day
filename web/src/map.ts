@@ -34,7 +34,7 @@ function relax(nodes: Node[], w: number, h: number) {
 export function drawMap(box: HTMLElement, all: Deal[]) {
   const w = box.clientWidth, h = box.clientHeight;
   if (!w || !h) return;
-  const small = w < 620, list = all.slice(0, small ? 5 : 10);
+  const small = w < 620, list = all.slice(0, small ? 3 : 6);
   const proj = geoConicConformal().rotate([-4, 0]).center([0, 47]).parallels([38, 55])
     .fitExtent([[small ? 6 : 60, 24], [w - (small ? 6 : 60), h - 24]], { type: 'MultiPoint', coordinates: [[-9.6, 38], [18.4, 41], [-3, small ? 36 : 36.6], [-2, 56], [14.5, 54]] });
   const path = geoPath(proj);
@@ -64,7 +64,7 @@ export function drawMap(box: HTMLElement, all: Deal[]) {
   relax([...nodes.values()], w, h);
 
   // The biggest moves carry the player's photo; their line bends to pass through it.
-  const heads = small ? 3 : 6, top = Math.max(...list.map(d => d.raw), 1);
+  const heads = list.length, top = Math.max(...list.map(d => d.raw), 1);
   const bubbles = list.map((d, i): Node => {
     const [a, b] = ends[i], side = i % 2 ? 1 : -1, len = Math.hypot(b.x - a.x, b.y - a.y), near = len < 90 ? (i < heads ? 46 : 16) : 0;
     const x = (a.x + b.x) / 2 + ((b.y - a.y) * 0.16 + near) * side, y = (a.y + b.y) / 2 - (b.x - a.x) * 0.16 * side - near;
@@ -85,9 +85,9 @@ export function drawMap(box: HTMLElement, all: Deal[]) {
     lines.unshift(`<g class="move" data-deal="${d.id}"><path d="${p}" stroke="#070c10" stroke-width="${width + 5}" opacity=".7"/>
       <path class="line" pathLength="1" d="${p}" stroke="url(#g${i})" stroke-width="${width}"/><path class="dash" d="${p}" stroke-width="${Math.max(1.5, width / 4)}"/><path d="${p}" stroke="transparent" stroke-width="24"/></g>`);
     if (i >= heads) return;
-    const ph = photo(d, 'from'), r = m.r;
+    const ph = photo(d, 'from') ?? photo(d, 'to'), r = m.r;
     faces.push(`<button type="button" class="face ${i ? '' : 'first'}" data-deal="${d.id}" style="left:${m.x}px;top:${m.y}px;--r:${r}px;--c:${to}">
-      ${ph ? `<i><img src="/players/${ph.key}.jpg" alt="" style="${headshot(ph, r * 2)}"></i>` : `<em>${esc(surname(d.player).slice(0, 1))}</em>`}
+      ${ph ? `<i><img src="/players/${ph.key}.jpg" alt="" style="${headshot(ph, r * 2)}"></i>` : `<em>${crest(a.name, Math.round(r * 1.2))}</em>`}
       <span><b>${esc(surname(d.player))}</b> ${price(d)}</span></button>`);
   });
   const marks = held.map(n => `<a class="spot ${n.busy ? 'busy' : ''}" ${clubs.some(c => c.name === n.name) ? `href="#/club/${slug(n.name)}"` : ''} title="${esc(n.name)}" aria-label="${esc(n.name)}"
