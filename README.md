@@ -11,7 +11,8 @@ About 12,000 signings since 2010 have a grade. [How grading works](GRADING.md).
 
 ## What's on the site
 - **Season:** the biggest signings of one season, with each player pictured at the club he left, and a map of the top moves.
-- **All-time:** best, worst and free signings by grade, pictured at the club he joined, plus biggest profits and record fees.
+- **All-time:** best value (by grade), biggest impact (football and trophies, ignoring the fee), best free transfers, worst
+  signings, biggest profits and record fees.
 - **Clubs:** clubs ranked overall and within their league, a page for each club, and a section per league listing every club
   that has played in it since 2000, relegated ones included.
 - **Then and now:** what old fees would cost in today's market.

@@ -87,8 +87,12 @@ function gradeBar(l: Deal[], labels = false) {
   return `<span class="mix ${labels ? 'tall' : ''}" role="img" aria-label="${n.map(([g, c]) => `${c} graded ${g}`).join(', ')}">${n.map(([g, c]) => `<i class="g${g}" style="flex:${c}">${labels && c / l.length > 0.05 ? `${g} <b>${c}</b>` : ''}</i>`).join('')}</span>`;
 }
 
+/** Football and winning at their grade weights (55 and 20), leaving money out. */
+const impact = (d: Deal) => 0.55 * d.grade!.football + 0.2 * d.grade!.winning;
+
 const ALL: Record<string, { name: string; lead: string; side: Side; pick: () => Deal[]; stat?: (d: Deal) => string; note?: (d: Deal) => string }> = {
-  best: { name: 'Best signings', lead: 'The highest grades since 2010, for the price paid and the size of the club.', side: 'to', pick: () => deals.filter(d => d.grade && d.kind === PAID).sort(byGrade) },
+  best: { name: 'Best value', lead: 'Who beat expectations most for the price? The highest grades since 2010 among players who cost a fee.', side: 'to', pick: () => deals.filter(d => d.grade && d.kind === PAID).sort(byGrade) },
+  impact: { name: 'Biggest impact', lead: 'Who did the most on the pitch, whatever he cost? Ranked on football and trophies since 2010, compared with what similar clubs usually get. The fee doesn’t count here, but it does count in the grade.', side: 'to', pick: () => deals.filter(d => d.grade).sort((a, b) => impact(b) - impact(a)) },
   free: { name: 'Best free transfers', lead: 'The highest grades for players who cost nothing.', side: 'to', pick: () => deals.filter(d => d.grade && d.kind === FREE).sort(byGrade) },
   worst: { name: 'Worst signings', lead: 'The lowest grades among deals that would cost €20m or more today.', side: 'to', pick: () => deals.filter(d => d.grade && d.adj >= 20).sort((a, b) => byGrade(b, a)) },
   flips: { name: 'Biggest profits', lead: 'Players bought, then sold on for far more.', side: 'to', pick: () => deals.filter(d => d.to >= 0 && profit(d) > 0).sort((a, b) => profit(b) - profit(a)), stat: d => `+${money(profit(d))}`, note: d => (d.kind === FREE ? 'signed free' : `bought for ${money(fee(d))}`) },

@@ -27,6 +27,9 @@ Each signing gets three scores, compared with what clubs of that squad value, in
 The result is compared mostly (65%) with the 300 deals closest in price, then graded on a curve: the top 1.5% get A+.
 Losing a player worth €30m or more for nothing caps the grade at A.
 
+**Two all-time lists:** *Best value* sorts paid signings by grade. *Biggest impact* uses only the football and winning scores,
+at the same weights, so the fee plays no part.
+
 **What gets a grade:** signings from 2012/13 to 2024/25. Signings from 2010 and 2011 only count if we can see at
 least half the stay and 900 minutes, with the early seasons estimated. Players with no recorded minutes are left
 ungraded, because the source has gaps and we can't tell "never played" from "missing".

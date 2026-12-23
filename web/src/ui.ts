@@ -69,7 +69,7 @@ export function card(d: Deal, rank: number, side: Side, size = '', stat = price(
     ${art(d, side)}
     <span class="rank">${rank}</span>${badge(d)}
     <span class="info">
-      <span class="name">${name(d)}</span>
+      <span class="name" style="--n:${Math.max(...surname(d.player).split(/[ -]/).map(w => w.length))}">${name(d)}</span>
       <span class="fee">${stat}${note ? `<small>${esc(note)}</small>` : ''}</span>
       <span class="route">${crest(a, 34)}<span>${esc(a)}</span><i aria-label="to">→</i>${crest(b, 34)}<span>${esc(b)}</span></span>
     </span></button>`;
